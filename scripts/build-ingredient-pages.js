@@ -121,7 +121,7 @@ function pageFor(ingredient){
   <meta name="twitter:image:alt" content="${businessName} logo for healthy juices and smoothies in Hartford CT" />
   <link rel="stylesheet" href="../../styles.css" />
   <script type="application/ld+json">${schema(pageSchema)}</script>
-<link rel="stylesheet" href="../../assets/site-menu.css?v=1418c3af4ad5">
+<link rel="stylesheet" href="../../assets/site-menu.css?v=1a56b8e6d7d3">
 </head>
 <body>
   <header class="top">
