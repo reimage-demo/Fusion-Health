@@ -48,14 +48,20 @@ html body .mn-header .mn-trigger {position:static;display:flex!important;flex-di
   .mn-header .mn-desktop-actions {position:absolute;right:0;top:50%;transform:translateY(-50%)}
 }
 
-/* Desktop navigation hover follows RentMeCT's text-color treatment. */
+/* Match the flat pointer-hover state of RentMeCT's desktop social links. */
 @media (min-width: 961px) and (hover: hover) and (pointer: fine) {
-  :is(header .links > a:not(.btn,.order-now)):hover:not(:focus-visible) {
-    color: var(--accent-umber, #7c6417) !important;
+  :is(header .mn-desktop-profiles a):hover:not(:focus-visible) {
+    color: inherit !important;
     background: transparent !important;
     text-decoration: none !important;
     border-color: transparent !important;
     box-shadow: none !important;
+    transform: none !important;
+    opacity: 1 !important;
   }
-  :is(header .links > a:not(.btn,.order-now)):hover:not(:focus-visible)::after { content: none !important; }
+  :is(header .mn-desktop-profiles a):hover:not(:focus-visible)::after { content: none !important; }
+  header .links > a:not(.btn,.order-now):hover:not(:focus-visible) {
+    background: transparent !important;
+    color: var(--ink, #15130f) !important;
+  }
 }
