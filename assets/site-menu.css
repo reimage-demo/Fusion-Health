@@ -48,6 +48,13 @@ html body .mn-header .mn-trigger {position:static;display:flex!important;flex-di
   .mn-header .mn-desktop-actions {position:absolute;right:0;top:50%;transform:translateY(-50%)}
 }
 
+/* Text navigation animates an underline. Desktop social links share its container
+   but never draw that line, including on the frame after the pointer leaves. */
+@media (min-width: 961px) {
+  header .mn-desktop-profiles a::after { content: none !important; }
+  header .mn-desktop-profiles a { transition: none !important; }
+}
+
 /* Match the flat pointer-hover state of RentMeCT's desktop social links. */
 @media (min-width: 961px) and (hover: hover) and (pointer: fine) {
   :is(header .mn-desktop-profiles a):hover:not(:focus-visible) {
@@ -59,7 +66,6 @@ html body .mn-header .mn-trigger {position:static;display:flex!important;flex-di
     transform: none !important;
     opacity: 1 !important;
   }
-  :is(header .mn-desktop-profiles a):hover:not(:focus-visible)::after { content: none !important; }
   header .links > a:not(.btn,.order-now):hover:not(:focus-visible) {
     background: transparent !important;
     color: var(--ink, #15130f) !important;
