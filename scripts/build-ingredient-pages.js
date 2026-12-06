@@ -121,7 +121,7 @@ function pageFor(ingredient){
   <meta name="twitter:image:alt" content="${businessName} logo for healthy juices and smoothies in Hartford CT" />
   <link rel="stylesheet" href="../../styles.css" />
   <script type="application/ld+json">${schema(pageSchema)}</script>
-<link rel="stylesheet" href="../../assets/site-menu.css">
+<link rel="stylesheet" href="../../assets/site-menu.css?v=1418c3af4ad5">
 </head>
 <body>
   <header class="top">
@@ -213,7 +213,7 @@ function pageFor(ingredient){
       <div class="footerBottom"><span>&copy; 2026 Fusion Health Juice Bar. All rights reserved.</span><span>879 New Britain Ave, Hartford, CT 06106</span></div>
     </div>
   </footer>
-<script type="module" src="../../assets/site-menu.js"></script>
+<script type="module" src="../../assets/site-menu.js?v=95f43b5a192a"></script>
 </body>
 </html>
 `;
